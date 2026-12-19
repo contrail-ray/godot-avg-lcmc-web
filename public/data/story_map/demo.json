@@ -1,0 +1,82 @@
+{
+  "id": "demo",
+  "axes": {
+    "x": "章节",
+    "y": "剧情"
+  },
+  "rows": ["narrator"],
+  "nodes": [
+    {
+      "id": "demo_ch31",
+      "x": 0,
+      "y": "narrator",
+      "title": "第31章：意大利与水手辛巴达",
+      "story_id": "demo.txt",
+      "entry_label": "chapter_31",
+      "requires": []
+    },
+    {
+      "id": "demo_ch32",
+      "x": 1,
+      "y": "narrator",
+      "title": "第32章：苏醒",
+      "story_id": "demo.txt",
+      "entry_label": "chapter_32",
+      "requires": ["demo_ch31"]
+    },
+    {
+      "id": "demo_ch33",
+      "x": 2,
+      "y": "narrator",
+      "title": "第33章：罗马强盗",
+      "story_id": "demo.txt",
+      "entry_label": "chapter_33",
+      "requires": ["demo_ch32"]
+    },
+    {
+      "id": "demo_ch34",
+      "x": 3,
+      "y": "narrator",
+      "title": "第34章：露面",
+      "story_id": "demo.txt",
+      "entry_label": "chapter_34",
+      "requires": ["demo_ch33"]
+    },
+    {
+      "id": "demo_ch35",
+      "x": 4,
+      "y": "narrator",
+      "title": "第35章：锤刑",
+      "story_id": "demo.txt",
+      "entry_label": "chapter_35",
+      "requires": ["demo_ch34"]
+    },
+    {
+      "id": "demo_ch36",
+      "x": 5,
+      "y": "narrator",
+      "title": "第36章：罗马狂欢节",
+      "story_id": "demo.txt",
+      "entry_label": "chapter_36",
+      "requires": ["demo_ch35"]
+    },
+    {
+      "id": "demo_ch37",
+      "x": 6,
+      "y": "narrator",
+      "title": "第37章：圣塞巴斯蒂安地下墓穴",
+      "story_id": "demo.txt",
+      "entry_label": "map_chapter_37",
+      "requires": ["demo_ch36"]
+    },
+    {
+      "id": "demo_ch38",
+      "x": 7,
+      "y": "narrator",
+      "title": "第38章：约定",
+      "story_id": "demo.txt",
+      "entry_label": "chapter_38",
+      "requires": ["demo_ch37"]
+    }
+  ]
+}

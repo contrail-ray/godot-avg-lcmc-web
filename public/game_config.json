@@ -1,0 +1,27 @@
+{
+  "_说明": "项目启动时一次性读取本配置及下方列出的数据文件。目录均相对于项目根目录；发布桌面版时，将本文件和 data 目录放在游戏程序旁即可修改剧情。",
+  "data_directory": "data",
+  "stories": {
+    "directory": "stories",
+    "files": [
+      "test.txt",
+      "demo.txt"
+    ],
+    "default": "test.txt"
+  },
+  "maps": {
+    "directory": "story_map",
+    "files": [
+      "test.json",
+      "demo.json"
+    ],
+    "default": "test.json"
+  },
+  "tables": {
+    "directory": "tables",
+    "files": {
+      "characters": "characters.json",
+      "backgrounds": "backgrounds.json"
+    }
+  }
+}
